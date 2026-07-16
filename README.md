@@ -99,7 +99,7 @@ PRODIGY_DS_02/
 │
 ├── data/
 ├── images/
-├── PRODIGY_DS_02.ipynb
+├── PRODIGY_DS_1.ipynb
 ├── README.md
 ├── requirements.txt
 └── LICENSE
